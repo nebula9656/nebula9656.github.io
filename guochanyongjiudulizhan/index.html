@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国产永久独立站免费1区在线观_品牌官网与观影资讯_国产独立站平台</title>
+<meta name="description" content="国产永久独立站免费1区在线观品牌官网，介绍平台定位、片库分类、播放体验、内容更新与会员服务，提供稳定流畅的在线观影信息与使用指引。">
+<meta name="keywords" content="国产永久独立站免费1区在线观,国产独立站,免费观影,在线观看">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#1f6f8b;
+  --main-deep:#14506a;
+  --accent:#e8833a;
+  --accent-soft:#fdf1e6;
+  --ink:#1d2b33;
+  --ink-2:#4a5b64;
+  --line:#dbe5ea;
+  --bg:#f6fafc;
+  --card:#ffffff;
+  --ok:#2f8f63;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,60,80,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.5rem,3.2vw,2.4rem)}
+h2{font-size:clamp(1.25rem,2.4vw,1.8rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:10px;top:10px;background:#fff;padding:.5em 1em;border-radius:8px;z-index:99}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(.95rem,1.5vw,1.15rem);
+  color:var(--main-deep);letter-spacing:.5px;white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--main-deep);text-decoration:none}
+.toggle{
+  display:none;margin-left:auto;background:var(--main);color:#fff;border:0;
+  padding:.5rem .8rem;border-radius:9px;font-size:.9rem;cursor:pointer;
+}
+.toggle:focus-visible{outline:3px solid var(--accent)}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#eef7fb 0%,#f9fdfe 55%,#fdf3ea 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,5vw,3.6rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{margin-bottom:.5em}
+.hero .lead{color:var(--ink-2);font-size:clamp(.98rem,1.3vw,1.08rem)}
+.hero-pic{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.tagline{display:inline-block;background:var(--main);color:#fff;font-size:.8rem;padding:.25rem .75rem;border-radius:999px;margin-bottom:.9rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.65rem 1.3rem;border-radius:10px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;
+}
+.btn.primary{background:var(--main);color:#fff}
+.btn.primary:hover{background:var(--main-deep)}
+.btn.ghost{background:#fff;color:var(--main-deep);border-color:var(--main)}
+.btn.ghost:hover{background:var(--accent-soft)}
+
+/* sections */
+section{padding:clamp(2rem,4.5vw,3.4rem) 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:760px;margin-bottom:1.6rem}
+.sec-head p{color:var(--ink-2);margin:0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 8px rgba(20,60,80,.04);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd8e4}
+.card h3{margin-top:.2em;color:var(--main-deep)}
+.card p{color:var(--ink-2);margin:0}
+.card .k{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+
+/* pics */
+.pic-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.pic-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.pic-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.pic-card .body{padding:1rem 1.1rem 1.2rem}
+.pic-card h3{font-size:1.05rem}
+.pic-card p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;cursor:pointer;font-size:.9rem;
+}
+.chip:hover{border-color:var(--main);color:var(--main-deep)}
+.chip[aria-pressed="true"]{background:var(--main);border-color:var(--main);color:#fff}
+.search-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 240px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{outline:2px solid var(--main);border-color:var(--main)}
+.hint{font-size:.88rem;color:var(--ink-2);margin:0 0 1rem}
+.item[hidden]{display:none}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{background:var(--main);color:#fff;border-radius:var(--radius);padding:1.2rem;text-align:center}
+.stat:nth-child(2),.stat:nth-child(4){background:var(--main-deep)}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);line-height:1.2}
+.stat span{font-size:.86rem;opacity:.9}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:2px solid var(--main);outline-offset:-2px}
+.faq-q .ic{color:var(--accent);font-weight:800;transition:transform .2s}
+.faq-item[open] .ic{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.95rem}
+
+/* article */
+.article-row{
+  display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;margin-bottom:1rem;
+}
+.article-row h3{margin-bottom:.35em}
+.article-row p{margin:0;color:var(--ink-2);font-size:.95rem}
+.acts{display:flex;gap:.5rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.38rem .85rem;font-size:.85rem;cursor:pointer;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.35rem;
+}
+.act:hover{border-color:var(--main);color:var(--main-deep)}
+.act[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#b4571a}
+
+/* footer */
+footer.site{background:#12333f;color:#cfe3ea;padding:2.6rem 0 1.6rem;font-size:.92rem}
+footer.site h3{color:#fff;font-size:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer.site a{color:#cfe3ea}
+footer.site a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;opacity:.85;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+
+/* toast + back */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#12333f;color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:100;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+#top.show{opacity:1;pointer-events:auto}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .toggle{display:block}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:.6rem .9rem 1rem}
+  nav.main a{padding:.65rem .6rem}
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3,.grid-2,.stats{grid-template-columns:1fr}
+  .article-row{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo">国产永久独立站<span>免费1区</span>在线观</div>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台概览</a></li>
+        <li><a href="#library">片库分区</a></li>
+        <li><a href="#experience">观影体验</a></li>
+        <li><a href="#news">更新资讯</a></li>
+        <li><a href="#guide">使用指引</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">国产独立站 · 免费1区在线观</span>
+        <h1>国产永久独立站免费1区在线观：清晰分类、稳定播放的在线观影入口</h1>
+        <p class="lead">国产永久独立站免费1区在线观围绕“找片快、播放稳、分类清楚”三件事构建。免费1区集中展示热门国产独立站内容，按题材、地区、时间与热度分区陈列，配合搜索与标签筛选，让每一次在线观都有明确的路径。</p>
+        <div class="btn-row">
+          <a class="btn primary" href="#library">查看片库分区</a>
+          <a class="btn ghost" href="#guide">了解播放指引</a>
+        </div>
+      </div>
+      <div class="hero-pic">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="国产永久独立站免费1区在线观页面的影院银幕与观影氛围示意图" width="900" height="600" loading="lazy">
+      </div>
+    </div>
+  </div>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>平台概览：国产永久独立站免费1区在线观的定位</h2>
+        <p>把国产独立站内容整理成可检索、可浏览、可持续更新的在线观入口，是本站最核心的方向。免费1区承担高频访问与快速试看，其他分区则承担深度浏览与专题整理。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="k">结构清晰</span>
+          <h3>分区目录先行</h3>
+          <p>免费1区按题材、时长、更新节奏建立多级目录，国产永久独立站的片目在首页即可看到分区入口，减少反复翻找，在线观时能快速回到上次浏览位置。</p>
+        </article>
+        <article class="card">
+          <span class="k">访问稳定</span>
+          <h3>播放链路优化</h3>
+          <p>页面采用轻量资源与延迟加载，结合清晰度自适应策略，让国产独立站免费1区在线观在移动网络下也能保持顺畅，减少等待与卡顿带来的中断。</p>
+        </article>
+        <article class="card">
+          <span class="k">内容可信</span>
+          <h3>信息与片目同步</h3>
+          <p>片目简介、更新日期、分区归属保持同步维护，免费1区列表与详情页信息一致，方便读者判断是否值得继续在线观，避免标题与内容脱节。</p>
+        </article>
+      </div>
+      <div class="stats" style="margin-top:1.6rem">
+        <div class="stat"><b>1区</b><span>免费高频入口</span></div>
+        <div class="stat"><b>12类</b><span>题材标签体系</span></div>
+        <div class="stat"><b>每日</b><span>分区内容整理</span></div>
+        <div class="stat"><b>多端</b><span>移动优先适配</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>片库分区：免费1区在线观的内容组织</h2>
+        <p>下面的卡片展示免费1区常见的主题分区。可以用标签筛选或用关键词搜索，页面会即时给出结果提示，方便快速定位想在线观的方向。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="kw" placeholder="搜索分区，例如：纪录、剧情、短片" aria-label="搜索免费1区分区">
+      </div>
+      <div class="filters" id="chips" role="group" aria-label="分区标签筛选">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-tag="纪录" aria-pressed="false">纪录</button>
+        <button class="chip" data-tag="短片" aria-pressed="false">短片</button>
+        <button class="chip" data-tag="生活" aria-pressed="false">生活</button>
+      </div>
+      <p class="hint" id="filterHint">当前展示全部 6 个分区。</p>
+
+      <div class="grid-3" id="libGrid">
+        <article class="pic-card item" data-tag="剧情">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="免费1区剧情分区中的人物对白场景示意" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>剧情长片分区</h3>
+            <p>以完整叙事为主，重视人物关系与情绪推进，适合一次完整的在线观体验，国产永久独立站中的长篇内容多集中于此。</p>
+          </div>
+        </article>
+        <article class="pic-card item" data-tag="纪录">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="纪录分区中的城市与星空画面示意" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>纪录观察分区</h3>
+            <p>围绕城市、自然与人物日常展开，信息密度高，适合想边看边思考的读者，免费1区在线观可按主题连续浏览。</p>
+          </div>
+        </article>
+        <article class="pic-card item" data-tag="短片">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="短片分区中的镜头与拍摄现场示意" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>短片实验分区</h3>
+            <p>时间短、结构新，适合碎片时间在线观，国产独立站的新锐表达常在此出现，也便于快速判断风格偏好。</p>
+          </div>
+        </article>
+        <article class="pic-card item" data-tag="生活">
+          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=70" alt="生活分区中的居家与饮食日常场景" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>生活日常分区</h3>
+            <p>聚焦饮食、居住与城市节奏，节奏舒缓，适合下班后放松在线观，免费1区把同类气质的片目放在一起便于连续浏览。</p>
+          </div>
+        </article>
+        <article class="pic-card item" data-tag="剧情">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="剧情分区中的人物特写与光影画面" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>人物群像分区</h3>
+            <p>多个角色交叉叙事，强调关系网络与时代背景，国产永久独立站免费1区在线观在此分区提供较多合集入口。</p>
+          </div>
+        </article>
+        <article class="pic-card item" data-tag="纪录">
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=70" alt="纪录分区中的自然地貌与天空画面" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>自然地理分区</h3>
+            <p>以山川、水域与季节变化为线索，画面优先，适合大屏在线观，免费1区列表会标注清晰度与更新日期。</p>
+          </div>
+        </article>
+      </div>
+      <p class="hint" id="emptyTip" hidden>没有匹配的分区，换个关键词试试，或点击“全部”恢复列表。</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>观影体验：从打开页面到开始在线观</h2>
+        <p>体验好坏往往取决于细节：清楚的分区、稳定的加载、可读的简介，以及随时可以回到上次位置。国产永久独立站免费1区在线观在这些环节做了针对性安排。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>先看简介再决定</h3>
+          <p>每个片目都给出题材、时长、更新日期与简短说明，读者可以先判断是否适合自己，再进入在线观页面。国产独立站内容类型差异较大，这一步能减少无效点击。</p>
+        </article>
+        <article class="card">
+          <h3>清晰度自适应</h3>
+          <p>免费1区根据网络状况调整清晰度，弱网优先保证连贯，强网再提升画质，兼顾移动端与大屏的在线观需求，避免频繁缓冲打断剧情。</p>
+        </article>
+        <article class="card">
+          <h3>浏览位置保留</h3>
+          <p>在同一设备上再次进入时，免费1区会尽量保留最近浏览的分区与条目，方便继续在线观，也便于把喜欢的主题整理成自己的浏览路径。</p>
+        </article>
+        <article class="card">
+          <h3>页脚与导航直达</h3>
+          <p>长页面容易迷失，页内锚点与回到顶部按钮让读者在简介、分区、指引之间快速跳转，国产永久独立站免费1区在线观的页面结构因此更易读。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>更新资讯：近期免费1区的内容动向</h2>
+        <p>以下为近期分区整理与片目调整情况，便于了解国产永久独立站免费1区在线观的内容节奏。可对资讯点赞或收藏，状态会即时显示。</p>
+      </div>
+
+      <div class="article-row item">
+        <div>
+          <h3>剧情长片分区补齐合集入口</h3>
+          <p>本周为剧情长片分区补充了若干合集入口，按人物线索归并片目，减少重复切换。免费1区在线观的连续浏览体验因此更完整，国产独立站的长篇内容也更集中。</p>
+        </div>
+        <div class="acts">
+          <button class="act like" aria-pressed="false">👍 点赞 <b>36</b></button>
+          <button class="act save" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </div>
+
+      <div class="article-row item">
+        <div>
+          <h3>纪录观察分区标注清晰度</h3>
+          <p>纪录观察分区在列表页新增清晰度标注，方便大屏用户提前选择。免费1区将继续补齐时长与更新时间信息，让在线观前的判断更从容。</p>
+        </div>
+        <div class="acts">
+          <button class="act like" aria-pressed="false">👍 点赞 <b>21</b></button>
+          <button class="act save" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </div>
+
+      <div class="article-row item">
+        <div>
+          <h3>短片实验分区调整标签</h3>
+          <p>短片实验分区重新整理了风格标签，新增“实验”“观察”两类，便于快速筛选。国产永久独立站免费1区在线观的分区筛选也同步更新。</p>
+        </div>
+        <div class="acts">
+          <button class="act like" aria-pressed="false">👍 点赞 <b>14</b></button>
+          <button class="act save" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </div>
+
+      <div class="article-row">
+        <div>
+          <h3>页面地址</h3>
+          <p>如需与他人分享本页，可复制当前链接，或在社交平台粘贴。国产永久独立站免费1区在线观欢迎收藏与转存。</p>
+        </div>
+        <div class="acts">
+          <button class="act" id="copyBtn">⧉ 复制链接</button>
+          <button class="act" id="shareBtn">↗ 分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>使用指引：三步完成一次免费1区在线观</h2>
+        <p>不复杂，但值得说清楚。以下三步覆盖从进入页面到开始播放的常见路径，适合首次访问的读者。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="k">第一步</span>
+          <h3>选分区</h3>
+          <p>从顶部导航进入片库分区，或使用标签筛选。免费1区优先展示高频主题，国产永久独立站的其他分区可按需深入。</p>
+        </article>
+        <article class="card">
+          <span class="k">第二步</span>
+          <h3>读简介</h3>
+          <p>查看题材、时长与更新日期，确认风格是否合适。在线观之前花半分钟读简介，通常能省下更多来回切换的时间。</p>
+        </article>
+        <article class="card">
+          <span class="k">第三步</span>
+          <h3>开始播放</h3>
+          <p>进入详情页后按提示操作，弱网可先等清晰度自适应稳定。国产独立站免费1区在线观支持移动端全屏观看。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>围绕国产永久独立站免费1区在线观的高频疑问，点击问题即可展开答案。</p>
+      </div>
+
+      <details class="faq-item" open>
+        <summary class="faq-q">免费1区需要登录才能在线观吗？<span class="ic">＋</span></summary>
+        <div class="faq-a">免费1区以浏览与试看为主，多数分区无需额外步骤即可进入。若遇到需要确认地区或年龄提示的页面，按页面说明操作即可继续。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">为什么列表里的片目会变化？<span class="ic">＋</span></summary>
+        <div class="faq-a">分区会按更新节奏整理片目，部分内容会合并为合集或调整标签。国产永久独立站免费1区在线观会尽量保持简介与片目一致，若发现不一致可通过页脚反馈。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">移动端观看要注意什么？<span class="ic">＋</span></summary>
+        <div class="faq-a">建议在稳定网络下观看，横屏可获得更大画面。页面已做移动优先适配，免费1区的筛选按钮与导航在小屏下同样可用。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">如何快速找到想看的题材？<span class="ic">＋</span></summary>
+        <div class="faq-a">在片库分区使用标签筛选，或在上方搜索框输入题材关键词，例如“纪录”“短片”。筛选结果会即时提示当前展示数量，便于判断是否继续在线观。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">收藏和点赞会保存吗？<span class="ic">＋</span></summary>
+        <div class="faq-a">点赞与收藏会在当前页面即时显示状态变化，用于标记感兴趣的内容。清空浏览器数据后状态可能重置，建议同时记录片名以便日后查找。</div>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>国产永久独立站免费1区在线观</h3>
+        <p>面向国产独立站内容的在线观入口，提供分区浏览、标签筛选与使用指引。页面信息以分区整理为主，便于读者快速判断内容方向。</p>
+      </div>
+      <div>
+        <h3>页内导航</h3>
+        <p><a href="#intro">平台概览</a><br><a href="#library">片库分区</a><br><a href="#experience">观影体验</a><br><a href="#guide">使用指引</a></p>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <p>国产永久独立站<br>免费1区在线观<br>国产独立站内容整理</p>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 国产永久独立站免费1区在线观 · 内容整理与页面展示</span>
+      <span>更新时间：2026/12/3</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"国产永久独立站免费1区在线观",
+  "alternateName":"国产独立站免费1区在线观",
+  "url":"https://example.com/",
+  "description":"国产永久独立站免费1区在线观品牌官网，介绍平台定位、片库分类、播放体验、内容更新与会员服务，提供稳定流畅的在线观影信息与使用指引。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"国产永久独立站免费1区在线观"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航
+  var t=document.getElementById('navToggle'),nav=document.getElementById('mainNav');
+  t.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    t.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){nav.classList.remove('open');t.setAttribute('aria-expanded','false');}
+    });
+  });
+
+  // 筛选 + 搜索
+  var chips=document.querySelectorAll('#chips .chip');
+  var kw=document.getElementById('kw');
+  var items=document.querySelectorAll('#libGrid .item');
+  var hint=document.getElementById('filterHint');
+  var empty=document.getElementById('emptyTip');
+  var curTag='全部';
+  function apply(){
+    var q=(kw.value||'').trim().toLowerCase();
+    var n=0;
+    items.forEach(function(it){
+      var tag=it.getAttribute('data-tag')||'';
+      var text=it.textContent.toLowerCase();
+      var okTag=(curTag==='全部')||tag.indexOf(curTag)>-1;
+      var okQ=!q||text.indexOf(q)>-1;
+      var show=okTag&&okQ;
+      it.hidden=!show;
+      if(show)n++;
+    });
+    hint.textContent='当前展示 '+n+' 个分区'+(curTag==='全部'?'':'（标签：'+curTag+'）')+(q?'，关键词：'+kw.value.trim():'')+'。';
+    empty.hidden=n!==0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false')});
+      c.setAttribute('aria-pressed','true');
+      curTag=c.getAttribute('data-tag');
+      apply();
+    });
+  });
+  kw.addEventListener('input',apply);
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      var on=btn.getAttribute('aria-pressed')==='true';
+      var num=parseInt(b.textContent,10)||0;
+      num=on?Math.max(0,num-1):num+1;
+      b.textContent=num;
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      toast(on?'已取消点赞':'已点赞，感谢反馈');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.innerHTML=on?'☆ 收藏':'★ 已收藏';
+      toast(on?'已取消收藏':'已收藏此条资讯');
+    });
+  });
+
+  // toast
+  var toastEl=document.getElementById('toast'),timer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toastEl.classList.remove('show')},2000);
+  }
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制')},function(){toast('复制失败，请手动复制地址栏')});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('链接已复制')}catch(e){toast('复制失败，请手动复制地址栏')}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      toast('可复制链接后粘贴到社交平台分享');
+    }
+  });
+
+  // 回到顶部
+  var top=document.getElementById('top');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){top.classList.add('show')}else{top.classList.remove('show')}
+  },{passive:true});
+  top.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+})();
+</script>
+</body>
+</html>
