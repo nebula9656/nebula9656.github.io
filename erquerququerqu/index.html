@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二区二区去二区_二区二区去二区生活方式指南_二区二区去二区社区与品牌</title>
+<meta name="description" content="二区二区去二区品牌官方网站，面向二区二区去二区社区提供生活方式资讯、活动预告、精选好物与会员服务，让每一次二区二区去二区都值得期待。">
+<meta name="keywords" content="二区二区去二区,二区二区去二区生活方式,二区二区去二区社区">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f64;
+  --brand-deep:#14493f;
+  --brand-light:#3f9d8f;
+  --accent:#e0812d;
+  --accent-soft:#f6b56b;
+  --ink:#1d2a2e;
+  --ink-soft:#42585c;
+  --line:#d9e4e1;
+  --bg:#f5faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(20,73,63,.10);
+  --shadow-hover:0 14px 34px rgba(20,73,63,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+ul{padding-left:1.2em;margin:0 0 1em}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.section{padding:clamp(48px,7vw,88px) 0}
+.section--alt{background:#eef6f3}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  color:var(--brand);text-transform:uppercase;font-weight:700;margin-bottom:.7em;
+}
+.lead{color:var(--ink-soft);font-size:clamp(1rem,1.5vw,1.1rem);max-width:60ch}
+.btn{
+  display:inline-block;padding:.72em 1.5em;border-radius:999px;
+  background:var(--brand);color:#fff;font-weight:600;font-size:.95rem;
+  border:2px solid var(--brand);cursor:pointer;transition:background .25s,color .25s,transform .2s,box-shadow .25s;
+}
+.btn:hover,.btn:focus-visible{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn--ghost{background:transparent;color:var(--brand-deep)}
+.btn--ghost:hover,.btn--ghost:focus-visible{background:var(--brand-deep);color:#fff}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(245,250,248,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{font-weight:800;font-size:clamp(1rem,2.2vw,1.28rem);color:var(--brand-deep);letter-spacing:.02em;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-deep);transition:transform .25s,opacity .25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.site-nav ul{display:flex;gap:clamp(10px,2vw,26px);list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{font-size:.94rem;font-weight:600;color:var(--ink-soft);padding:6px 2px;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.site-nav a:hover,.site-nav a:focus-visible,.site-nav a.active{color:var(--brand-deep);border-bottom-color:var(--accent);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#14493f 0%,#1f6f64 52%,#3f9d8f 100%);
+  color:#eaf6f2;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;max-width:720px;max-height:720px;
+  background:radial-gradient(circle,rgba(246,181,107,.28),transparent 62%);border-radius:50%;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,52px);align-items:center;padding:clamp(48px,8vw,96px) 0}
+.hero h1{color:#fff}
+.hero p{color:#d3eae4}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:1.4em}
+.hero .btn{background:var(--accent);border-color:var(--accent)}
+.hero .btn:hover,.hero .btn:focus-visible{background:var(--accent-soft);border-color:var(--accent-soft);color:var(--brand-deep)}
+.hero .btn--ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+.hero .btn--ghost:hover,.hero .btn--ghost:focus-visible{background:#fff;color:var(--brand-deep)}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 24px 48px rgba(0,0,0,.28)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.94);color:var(--brand-deep);
+  border-radius:12px;padding:8px 14px;font-size:.82rem;font-weight:700;letter-spacing:.04em;
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(18px,3vw,40px);margin-top:2em;list-style:none;padding:0}
+.hero-stats strong{display:block;font-size:clamp(1.3rem,2.6vw,1.9rem);color:#fff}
+.hero-stats span{font-size:.84rem;color:#bcdcd4}
+
+/* cards & grid */
+.grid{display:grid;gap:clamp(16px,2.4vw,26px)}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--brand-light)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:clamp(16px,2.2vw,24px);display:flex;flex-direction:column;flex:1}
+.card-body p{color:var(--ink-soft);font-size:.94rem;margin-bottom:.9em}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand-deep);background:#dcf0ea;border-radius:999px;padding:3px 11px;margin-bottom:.8em;align-self:flex-start;
+}
+.tag--accent{background:#fdeed9;color:#9c5411}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 clamp(20px,3vw,32px);align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.5em 1.1em;
+  font-size:.88rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:all .22s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-search{
+  flex:1 1 220px;max-width:340px;min-width:180px;padding:.62em 1em;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);
+}
+.filter-search:focus{outline:none;border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(63,157,143,.18)}
+.empty-tip{display:none;padding:1.2em;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-tip.show{display:block}
+
+/* learn list */
+.learn-list{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:step}
+.learn-list li{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px 18px 64px;
+  position:relative;transition:border-color .22s,box-shadow .22s;counter-increment:step;
+}
+.learn-list li::before{
+  content:counter(step,decimal-leading-zero);position:absolute;left:18px;top:18px;
+  font-weight:800;color:var(--brand-light);font-size:1.05rem;letter-spacing:.04em;
+}
+.learn-list li:hover{border-color:var(--brand-light);box-shadow:var(--shadow)}
+.learn-list strong{display:block;color:var(--brand-deep)}
+.learn-list small{color:var(--ink-soft)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:18px 52px 18px 20px;font-size:1rem;font-weight:700;color:var(--brand-deep);
+  position:relative;font-family:inherit;line-height:1.5;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);
+  font-size:1.5rem;font-weight:400;color:var(--brand-light);transition:transform .25s;
+}
+.faq-q[aria-expanded="true"]::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{margin:0;padding:0 20px 18px;color:var(--ink-soft);font-size:.95rem}
+.faq-q:hover{background:#f2f9f6}
+
+/* quote / cta */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#e9f6f2;border-radius:24px;padding:clamp(30px,5vw,56px);
+  display:grid;grid-template-columns:1.4fr auto;gap:24px;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.3em}
+.cta-band p{color:#c9e5de;margin:0}
+.cta-band .btn{background:var(--accent);border-color:var(--accent);white-space:nowrap}
+.cta-band .btn:hover,.cta-band .btn:focus-visible{background:var(--accent-soft);border-color:var(--accent-soft);color:var(--brand-deep)}
+
+/* footer */
+.site-footer{background:#123a33;color:#c4ddd6;padding:clamp(38px,6vw,64px) 0 26px;margin-top:8px}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:clamp(20px,3vw,40px)}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9em}
+.site-footer a{color:#c4ddd6;font-size:.93rem}
+.site-footer a:hover,.site-footer a:focus-visible{color:var(--accent-soft)}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.footer-brand p{font-size:.92rem;max-width:34ch}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:clamp(26px,4vw,44px);padding-top:18px;font-size:.84rem;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;color:#9fc2ba}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:12px 22px;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .25s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep)}
+
+/* interactions */
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:.6em}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42em .95em;
+  font-size:.85rem;font-weight:600;color:var(--ink-soft);cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:6px;transition:all .22s;
+}
+.act:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.act.on{background:#dcf0ea;border-color:var(--brand-light);color:var(--brand-deep)}
+.act--save.on{background:#fdeed9;border-color:var(--accent);color:#8a4a0e}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding-top:44px;padding-bottom:52px}
+  .hero-figure{max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .site-nav.open{max-height:420px}
+  .site-nav ul{flex-direction:column;gap:0;padding:8px clamp(16px,4vw,32px) 16px}
+  .site-nav li{border-bottom:1px solid var(--line)}
+  .site-nav li:last-child{border-bottom:0}
+  .site-nav a{display:block;padding:13px 0;font-size:1rem;border-bottom:0}
+  .site-nav a:hover,.site-nav a.active{color:var(--brand);border-bottom:0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{gap:20px}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{text-align:left}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="二区二区去二区 首页">二区二区去二区<span>·品牌</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#guides">精选指南</a></li>
+        <li><a href="#life">生活方式</a></li>
+        <li><a href="#calendar">活动日历</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow" style="color:#f6b56b">二区二区去二区 · 城市生活新提案</span>
+        <h1 id="heroTitle">二区二区去二区，把日常过成值得期待的旅程</h1>
+        <p class="lead">二区二区去二区是一个围绕街区生活、在地文化与好友同行而生的品牌。我们相信，一趟好的“去二区”不必远行——它可以是周末的一次慢走、一场街角市集、一次与邻里的深聊。这里汇集二区二区去二区的生活方式指南、活动预告与精选好物，让每次出发都有方向。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#guides">查看精选指南</a>
+          <a class="btn btn--ghost" href="#calendar">本月活动日历</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>48+</strong><span>在地生活指南</span></li>
+          <li><strong>26</strong><span>年度社区活动</span></li>
+          <li><strong>12,600</strong><span>二区二区去二区同行者</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1000&q=70" alt="二区二区去二区街区傍晚的城市漫步景象" width="1000" height="750" loading="eager">
+        <figcaption class="hero-badge">二区二区去二区 · 周末慢行计划</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <span class="eyebrow">品牌简介</span>
+      <h2 id="aboutTitle">二区二区去二区，为“生活半径”重新画一条线</h2>
+      <div class="grid grid-2" style="align-items:start">
+        <div>
+          <p>二区二区去二区诞生于一次很普通的周末散步：我们发现，很多人对城市的熟悉只停留在通勤路线，而真正有趣的部分，往往藏在“二区”这样的生活片区里。于是，二区二区去二区开始把街区里的咖啡店、旧书店、社区花园、运动空间一一记录，形成可被复用的行走路线与生活建议。</p>
+          <p>我们希望二区二区去二区不只是一个名词，而是一种行动：当你不知道周末去哪，当你想认识同城的朋友，当你想把生活过得更松弛一点，都可以选择二区二区去二区。品牌内容团队坚持实地走访，所有路线、活动与体验均由编辑与社区伙伴共同完成核实，再整理成结构清晰的指南。</p>
+          <p>从内容到社群，从线上指南到线下活动，二区二区去二区始终围绕三个关键词展开：<strong>在地、真实、可持续</strong>。在地，意味着尊重街区原有的节奏；真实，意味着不夸大、不摆拍；可持续，意味着每一次出发都尽量轻量、低碳、对邻里友好。</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=70" alt="二区二区去二区社区街角店铺与行人" width="1000" height="667" loading="lazy" style="border-radius:16px;box-shadow:var(--shadow)">
+          <ul class="learn-list" style="margin-top:20px">
+            <li><strong>实地走访</strong><small>每条二区二区去二区路线都由编辑亲自走完并记录时间、预算与体感。</small></li>
+            <li><strong>社区共建</strong><small>居民、店主与志愿者共同参与推荐，减少信息偏差。</small></li>
+            <li><strong>轻量出发</strong><small>鼓励步行、骑行与公共交通，让二区二区去二区更从容。</small></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guides with filter -->
+  <section class="section section--alt" id="guides" aria-labelledby="guidesTitle">
+    <div class="container">
+      <span class="eyebrow">精选指南</span>
+      <h2 id="guidesTitle">二区二区去二区，六条可以直接出发的路线</h2>
+      <p class="lead">按兴趣筛选，找到与你当下心情匹配的二区二区去二区方案。输入关键词可进一步过滤标题与描述。</p>
+
+      <div class="filter-bar" role="group" aria-label="指南筛选">
+        <input type="search" class="filter-search" id="guideSearch" placeholder="搜索：咖啡、夜行、市集、亲子…" aria-label="搜索二区二区去二区指南">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="walk" aria-pressed="false">慢行</button>
+        <button class="chip" data-filter="food" aria-pressed="false">风味</button>
+        <button class="chip" data-filter="culture" aria-pressed="false">人文</button>
+        <button class="chip" data-filter="family" aria-pressed="false">亲子</button>
+      </div>
+
+      <div class="grid grid-3" id="guideGrid">
+        <article class="card" data-cat="walk" data-text="清晨慢行 河岸 步道 二区二区去二区 呼吸">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="二区二区去二区河岸慢行步道的清晨景色" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">慢行</span>
+            <h3>清晨六点的河岸慢行</h3>
+            <p>沿二区二区去二区河岸步道向东，全程约 3.2 公里，用时 50 分钟。适合早起者，也适合想要清空思绪的人。路线经过两处观景平台与一处社区花园。</p>
+            <div class="actions">
+              <button class="act act--like" data-count="126" aria-pressed="false"><span>♡</span> <b>126</b></button>
+              <button class="act act--save" aria-pressed="false">收藏</button>
+              <button class="act act--copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-text="街角风味 面包 咖啡 二区二区去二区 早餐 市集">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=70" alt="二区二区去二区街角面包店刚出炉的面包" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag tag--accent">风味</span>
+            <h3>街角面包与手冲的早晨</h3>
+            <p>二区二区去二区人气早餐组合：社区面包房的酸种吐司，配隔壁小馆的浅烘手冲。编辑建议 8:30 前到店，避开周末排队高峰，人均消费约 35 元。</p>
+            <div class="actions">
+              <button class="act act--like" data-count="203" aria-pressed="false"><span>♡</span> <b>203</b></button>
+              <button class="act act--save" aria-pressed="false">收藏</button>
+              <button class="act act--copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="culture" data-text="旧书店 人文 夜晚 二区二区去二区 阅读 展览">
+          <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=70" alt="二区二区去二区旧书店内的书架与阅读空间" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">人文</span>
+            <h3>旧书店的夜读时光</h3>
+            <p>二区二区去二区有三家坚持到晚上十点的旧书店。我们整理了各自的选书风格、安静程度与座位数量，适合独处，也适合两三个朋友低声交换最近读到的好句子。</p>
+            <div class="actions">
+              <button class="act act--like" data-count="88" aria-pressed="false"><span>♡</span> <b>88</b></button>
+              <button class="act act--save" aria-pressed="false">收藏</button>
+              <button class="act act--copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="family" data-text="亲子 社区花园 二区二区去二区 自然 观察">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=70" alt="二区二区去二区社区花园里孩子观察植物" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">亲子</span>
+            <h3>社区花园的自然观察课</h3>
+            <p>二区二区去二区社区花园每月开放两次亲子观察时段。带上放大镜与本子，记录叶脉、昆虫与季节变化。全程免费，需提前在小程序预约，每场限 20 组家庭。</p>
+            <div class="actions">
+              <button class="act act--like" data-count="157" aria-pressed="false"><span>♡</span> <b>157</b></button>
+              <button class="act act--save" aria-pressed="false">收藏</button>
+              <button class="act act--copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="walk food" data-text="夜行 小馆 二区二区去二区 夜宵 灯光">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="二区二区去二区夜晚小馆暖色灯光" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag tag--accent">风味</span>
+            <h3>夜行路线：灯光下的小馆</h3>
+            <p>适合下班后的二区二区去二区夜行方案：从地铁口出发，穿过两盏老路灯，抵达四家营业到深夜的小馆。路线避开主路，安静且安全，单程步行 18 分钟。</p>
+            <div class="actions">
+              <button class="act act--like" data-count="312" aria-pressed="false"><span>♡</span> <b>312</b></button>
+              <button class="act act--save" aria-pressed="false">收藏</button>
+              <button class="act act--copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="culture walk" data-text="建筑 街区 二区二区去二区 历史 立面 摄影">
+          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=70" alt="二区二区去二区街区老建筑立面细节" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">人文</span>
+            <h3>读懂二区二区去二区的立面</h3>
+            <p>从窗框样式到阳台栏杆，二区二区去二区的建筑记录着不同年代的生活习惯。这条路线用 90 分钟串联十二处值得停留的立面细节，适合摄影与建筑爱好者。</p>
+            <div class="actions">
+              <button class="act act--like" data-count="74" aria-pressed="false"><span>♡</span> <b>74</b></button>
+              <button class="act act--save" aria-pressed="false">收藏</button>
+              <button class="act act--copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的二区二区去二区指南，试试“咖啡”“夜行”或切换其他分类。</p>
+    </div>
+  </section>
+
+  <!-- Lifestyle -->
+  <section class="section" id="life" aria-labelledby="lifeTitle">
+    <div class="container">
+      <span class="eyebrow">生活方式</span>
+      <h2 id="lifeTitle">二区二区去二区的生活细节，值得被认真讨论</h2>
+      <p class="lead">我们把二区二区去二区的日常拆成可以实践的小问题：什么时间出门最舒服、如何安排一顿不赶时间的午餐、怎样让一次短途出行更轻。</p>
+
+      <div class="grid grid-3" style="margin-top:clamp(22px,3vw,36px)">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="二区二区去二区咖啡店内安静的靠窗座位" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">节奏</span>
+            <h3>给一顿午餐留出九十分钟</h3>
+            <p>二区二区去二区的午间并不拥挤，关键在于错峰。12:40 之后，多数小馆会出现一段安静窗口。把午餐当作一次短暂的休息，而不是任务之间的缝隙。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="二区二区去二区公园长椅与树影" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">空间</span>
+            <h3>找一张可以坐很久的长椅</h3>
+            <p>二区二区去二区的公园长椅有不同朝向：面水的适合发呆，背树的适合阅读。我们标记了六处光照舒适、人流适中的位置，适合一个人待上一个下午。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="二区二区去二区社区活动中的朋友交流" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">连接</span>
+            <h3>从一次共同出发开始认识邻里</h3>
+            <p>二区二区去二区每月组织一次开放行走，不设门槛、不需准备。走路本身成为对话的开始，很多参与者后来成了固定饭搭子。</p>
+          </div>
+        </article>
+      </div>
+
+      <div style="margin-top:clamp(26px,4vw,44px)">
+        <h3>二区二区去二区的四条实践建议</h3>
+        <ul class="learn-list">
+          <li><strong>把出发时间提早半小时</strong><small>二区二区去二区在早晨 8 点前的空气与人流都更适合慢行，光线也柔和。</small></li>
+          <li><strong>带上可重复使用的水杯</strong><small>沿线有多个补水点，减少一次性包装，是对街区最轻的善意。</small></li>
+          <li><strong>给路线留一个空白节点</strong><small>不把行程排满，才能对二区二区去二区的偶遇保持开放。</small></li>
+          <li><strong>离开前把座位归位</strong><small>公共空间的舒适依赖每个人的小动作，这也是二区二区去二区的默契。</small></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Calendar -->
+  <section class="section section--alt" id="calendar" aria-labelledby="calendarTitle">
+    <div class="container">
+      <span class="eyebrow">活动日历</span>
+      <h2 id="calendarTitle">2026 年冬季，二区二区去二区活动安排</h2>
+      <p class="lead">以下为二区二区去二区近期活动，报名入口统一在社区小程序开放。活动以步行为主，请根据天气准备合适衣物。</p>
+      <div class="grid grid-2" style="margin-top:clamp(20px,3vw,32px)">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">12 月 12 日 · 周六</span>
+            <h3>二区二区去二区冬日市集</h3>
+            <p>时间：10:00—17:00。地点：二区二区去二区社区广场。内容包括手作摊位、旧物交换与热饮分享，共 32 个摊位。现场设置儿童角与休息区，适合全家参与。</p>
+            <div class="actions">
+              <button class="act act--save" aria-pressed="false">收藏活动</button>
+              <button class="act act--copy">复制活动链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">12 月 20 日 · 周日</span>
+            <h3>河岸清野与慢行</h3>
+            <p>时间：8:30—11:00。集合点：二区二区去二区河岸东入口。沿河清理少量垃圾并记录观察到的鸟类，工具由组织方提供，活动结束有热茶与简短分享。</p>
+            <div class="actions">
+              <button class="act act--save" aria-pressed="false">收藏活动</button>
+              <button class="act act--copy">复制活动链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">1 月 9 日 · 周六</span>
+            <h3>街区立面摄影漫步</h3>
+            <p>时间：14:00—16:30。由本地摄影爱好者带队，讲解二区二区去二区建筑细节的拍摄角度与光线选择。自带相机或手机均可，人数上限 15 人。</p>
+            <div class="actions">
+              <button class="act act--save" aria-pressed="false">收藏活动</button>
+              <button class="act act--copy">复制活动链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">1 月 24 日 · 周六</span>
+            <h3>旧书店共读夜</h3>
+            <p>时间：19:00—21:00。二区二区去二区三家旧书店联合开放夜读，参与者可自带一本想分享的书，每人五分钟讲述。免费参与，需提前登记。</p>
+            <div class="actions">
+              <button class="act act--save" aria-pressed="false">收藏活动</button>
+              <button class="act act--copy">复制活动链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <span class="eyebrow">常见问答</span>
+      <h2 id="faqTitle">关于二区二区去二区，你可能想先了解</h2>
+      <div style="max-width:820px;margin-top:clamp(18px,3vw,28px)">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">二区二区去二区适合第一次独自前往吗？</button>
+          <div class="faq-a"><p>适合。二区二区去二区的主要路线都在生活片区内，人流稳定、照明良好。建议第一次选择清晨或下午的慢行路线，避开夜间复杂路段。所有指南都标注了预计用时与休息点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">活动需要付费吗？如何报名？</button>
+          <div class="faq-a"><p>二区二区去二区的社区活动大多免费，少数涉及材料成本的活动会明确标注费用。报名统一通过社区小程序，活动前 48 小时可取消，以便把名额让给其他人。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">指南里的路线会随季节调整吗？</button>
+          <div class="faq-a"><p>会。二区二区去二区的内容团队按季度复核路线，尤其关注施工、店铺营业时间与植被变化。页面标注的更新时间为最近一次实地复核时间，建议出发前再看一眼。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以把自己的二区二区去二区路线投稿吗？</button>
+          <div class="faq-a"><p>欢迎。我们鼓励居民分享自己的行走经验，投稿后可参与社区共建。编辑部会实地走一遍，再决定是否收录，并保留作者署名。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">带小朋友参加需要注意什么？</button>
+          <div class="faq-a"><p>亲子类活动会控制人数并安排志愿者协助。请为孩子准备水、防晒与便于行走的鞋。二区二区去二区社区花园的自然观察活动不建议携带宠物，以免影响观察。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="contactTitle">下一次二区二区去二区，和我们一起出发</h2>
+          <p>订阅二区二区去二区月度通讯，第一时间收到路线更新、活动报名与社区故事。我们尊重你的收件箱，每月只发送一封。</p>
+        </div>
+        <button class="btn" id="subscribeBtn">订阅月度通讯</button>
+      </div>
+
+      <div class="grid grid-3" style="margin-top:clamp(24px,4vw,40px)">
+        <div class="card">
+          <div class="card-body">
+            <h3>联系编辑部</h3>
+            <p>内容纠错、路线建议与投稿，欢迎发邮件至 hello@erquirer.example。我们通常在三个工作日内回复。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>社区合作</h3>
+            <p>二区二区去二区欢迎与本地店主、社区组织与公益团队合作，共同策划更贴近日常的活动与指南。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>开放时间</h3>
+            <p>线上指南与服务全年可访问；线下咨询点位于二区二区去二区社区中心一层，开放时间为周三至周日 10:00—18:00。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>二区二区去二区</h3>
+        <p>围绕街区生活与在地文化的品牌，提供二区二区去二区的生活方式指南、活动与社区服务，让每次出发都有方向。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#guides">精选指南</a></li>
+          <li><a href="#life">生活方式</a></li>
+          <li><a href="#calendar">活动日历</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>实用信息</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于二区二区去二区</h3>
+        <p style="font-size:.92rem">二区二区去二区坚持实地走访与社区共建，所有内容以真实体验为基础。更新时间：2026 年 12 月 3 日。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 二区二区去二区 版权所有</span>
+      <span>二区二区去二区 · 在地生活指南与社区品牌</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "二区二区去二区",
+  "description": "二区二区去二区是一个围绕街区生活与在地文化的生活方式品牌，提供精选行走指南、社区活动与生活建议。",
+  "slogan": "把日常过成值得期待的旅程",
+  "url": "https://www.example.com/",
+  "sameAs": ["https://www.example.com/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "二区二区去二区",
+  "url": "https://www.example.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  if(navToggle && siteNav){
+    navToggle.addEventListener('click', function(){
+      var open = siteNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    siteNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* likes */
+  document.querySelectorAll('.act--like').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var numEl = btn.querySelector('b');
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var next = !on;
+      btn.setAttribute('aria-pressed', next ? 'true' : 'false');
+      btn.classList.toggle('on', next);
+      btn.querySelector('span').textContent = next ? '♥' : '♡';
+      numEl.textContent = base + (next ? 1 : 0);
+      showToast(next ? '已点赞，感谢你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* save */
+  document.querySelectorAll('.act--save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var next = !on;
+      btn.setAttribute('aria-pressed', next ? 'true' : 'false');
+      btn.classList.toggle('on', next);
+      if(btn.textContent.indexOf('活动') > -1){
+        btn.textContent = next ? '已收藏活动' : '收藏活动';
+      }else{
+        btn.textContent = next ? '已收藏' : '收藏';
+      }
+      showToast(next ? '已加入你的收藏清单' : '已从收藏中移除');
+    });
+  });
+
+  /* copy link */
+  document.querySelectorAll('.act--copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href.split('#')[0] + '#guides';
+      var done = function(){ showToast('链接已复制，可分享给同行的人'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = url; document.body.appendChild(ta); ta.select();
+          document.execCommand('copy'); document.body.removeChild(ta);
+          done();
+        }catch(err){
+          showToast('复制失败，请手动复制地址栏链接');
+        }
+      }
+    });
+  });
+
+  /* filter */
+  var guideGrid = document.getElementById('guideGrid');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('guideSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    if(!guideGrid) return;
+    var keyword = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var cards = guideGrid.querySelectorAll('.card');
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = (card.getAttribute('data-text') || '') + ' ' + card.textContent.toLowerCase();
+      var catOk = activeFilter === 'all' || cat.indexOf(activeFilter) > -1;
+      var kwOk = !keyword || text.toLowerCase().indexOf(keyword) > -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    if(emptyTip) emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeFilter = chip.getAttribute('data-filter') || 'all';
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      // close siblings
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q && other.getAttribute('aria-expanded') === 'true'){
+          other.setAttribute('aria-expanded','false');
+          if(other.nextElementSibling) other.nextElementSibling.style.maxHeight = '0px';
+        }
+      });
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(panel){
+        panel.style.maxHeight = expanded ? '0px' : (panel.scrollHeight + 'px');
+      }
+    });
+  });
+
+  /* subscribe */
+  var subBtn = document.getElementById('subscribeBtn');
+  if(subBtn){
+    subBtn.addEventListener('click', function(){
+      showToast('订阅入口已开启，请留意邮箱确认信');
+    });
+  }
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(!toTop) return;
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* nav active highlight */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.getAttribute('id');
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  onScroll();
+})();
+</script>
+</body>
+  </html>
